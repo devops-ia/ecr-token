@@ -6,7 +6,7 @@ Image base with `aws-cli` and `kubectl` for [helm-ecr-token](https://github.com/
 
 Default base versions:
 
-* aws-cli: `2.44.0`
+* aws-cli: `2.44.1`
 * kubectl: `1.37.4`
 
 ## Image details (from dive)
